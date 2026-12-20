@@ -1,0 +1,205 @@
+{
+  "prenda": [
+    {
+      "_id": "1",
+      "estilo": "Vestido floral",
+      "temporada": "Verano",
+      "precioUnitario": 180,
+      "modeloPrenda": "Midi",
+      "modeloColor": "Rosa",
+      "modeloTalla": "M",
+      "estado": "Activo"
+    },
+    {
+      "_id": "2",
+      "estilo": "Blusa de lino",
+      "temporada": "Primavera",
+      "precioUnitario": 120,
+      "modeloPrenda": "Manga corta",
+      "modeloColor": "Blanco",
+      "modeloTalla": "S",
+      "estado": "Activo"
+    },
+    {
+      "_id": "3",
+      "estilo": "Chaqueta de jean",
+      "temporada": "Invierno",
+      "precioUnitario": 250,
+      "modeloPrenda": "Oversize",
+      "modeloColor": "Azul",
+      "modeloTalla": "L",
+      "estado": "Activo"
+    }
+  ],
+  "modelo": [
+    {
+      "_id": "1",
+      "descripcion": "Midi"
+    },
+    {
+      "_id": "2",
+      "descripcion": "Manga corta"
+    },
+    {
+      "_id": "3",
+      "descripcion": "Oversize"
+    }
+  ],
+  "color": [
+    {
+      "_id": "1",
+      "descripcion": "Rosa"
+    },
+    {
+      "_id": "2",
+      "descripcion": "Blanco"
+    },
+    {
+      "_id": "3",
+      "descripcion": "Azul"
+    }
+  ],
+  "talla": [
+    {
+      "_id": "1",
+      "descripcion": "S"
+    },
+    {
+      "_id": "2",
+      "descripcion": "M"
+    },
+    {
+      "_id": "3",
+      "descripcion": "L"
+    }
+  ],
+  "sucursal": [
+    {
+      "_id": "1",
+      "nombre": "Sucursal Centro",
+      "direccion": "Calle Sucre 123",
+      "telefono": "70000010",
+      "estado": "Activo"
+    },
+    {
+      "_id": "2",
+      "nombre": "Sucursal Equipetrol",
+      "direccion": "Av. San Martín 456",
+      "telefono": "70000011",
+      "estado": "Activo"
+    }
+  ],
+  "almacen": [
+    {
+      "_id": "1",
+      "nombre": "Almacén principal",
+      "direccion": "Parque Industrial, lote 8"
+    }
+  ],
+  "tipoEmpleado": [
+    {
+      "_id": "1",
+      "descripcion": "Vendedora",
+      "salario": 3000
+    },
+    {
+      "_id": "2",
+      "descripcion": "Encargada de sucursal",
+      "salario": 4500
+    }
+  ],
+  "empleado": [
+    {
+      "_id": "1",
+      "nombre": "Lucía",
+      "Ap_paterno": "Rojas",
+      "Ap_materno": "Vaca",
+      "ci": "1234567",
+      "telefono": "70000020",
+      "empleadoTipo": "Vendedora",
+      "estado": "Activo"
+    },
+    {
+      "_id": "2",
+      "nombre": "Carla",
+      "Ap_paterno": "Méndez",
+      "Ap_materno": "Soliz",
+      "ci": "7654321",
+      "telefono": "70000021",
+      "empleadoTipo": "Encargada de sucursal",
+      "estado": "Activo"
+    }
+  ],
+  "empleadoSucursal": [
+    {
+      "_id": "1",
+      "empleadoSucursal": "Lucía Rojas",
+      "sucursalEmpleado": "Sucursal Centro"
+    },
+    {
+      "_id": "2",
+      "empleadoSucursal": "Carla Méndez",
+      "sucursalEmpleado": "Sucursal Equipetrol"
+    }
+  ],
+  "inventarioPrenda": [
+    {
+      "_id": "1",
+      "inventarioPrenda": "Vestido floral",
+      "inventarioSucursal": "Sucursal Centro",
+      "cantidad": 12
+    },
+    {
+      "_id": "2",
+      "inventarioPrenda": "Blusa de lino",
+      "inventarioSucursal": "Sucursal Equipetrol",
+      "cantidad": 8
+    }
+  ],
+  "inventarioAlmacen": [
+    {
+      "_id": "1",
+      "prendaAlmacen": "Chaqueta de jean",
+      "almacenPrenda": "Almacén principal",
+      "cantidad": 40
+    }
+  ],
+  "mercaderia": [
+    {
+      "_id": "1",
+      "fechaCompra": "2026-11-02",
+      "cantidad": 60,
+      "precioTotal": 7200,
+      "observaciones": "Pedido de temporada",
+      "estado": "Activo"
+    }
+  ],
+  "detalleCompra": [
+    {
+      "_id": "1",
+      "detalleMerc": "Pedido de temporada",
+      "detallePrenda": "Chaqueta de jean"
+    }
+  ],
+  "venta": [
+    {
+      "_id": "1",
+      "fecha": "2026-12-10",
+      "cantidad": 2,
+      "precioTotal": 300,
+      "estado": "Activo"
+    }
+  ],
+  "detalleVenta": [
+    {
+      "_id": "1",
+      "ventaDetalle": "Venta 2026-12-10",
+      "detallePrenda": "Blusa de lino"
+    },
+    {
+      "_id": "2",
+      "ventaDetalle": "Venta 2026-12-10",
+      "detallePrenda": "Vestido floral"
+    }
+  ]
+}
