@@ -24,7 +24,7 @@ export const EditarDetalleVenta = () => {
     )
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/detalleVenta/${params.id}`, {
+        axios.patch(`/detalleVenta/${params.id}`, {
             "Venta": document.getElementById("intCantidad").value,
             "Prenda": document.getElementById("intPrecioUnitario").value
         })

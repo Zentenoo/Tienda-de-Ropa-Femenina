@@ -22,7 +22,7 @@ export const CreateInventarioPrenda = () => {
     )
 
     const onSubmit = () => {
-        axios.post("http://localhost:5005/inventarioPrenda", {
+        axios.post("/inventarioPrenda", {
             "Sucursal": document.getElementById("strNombre").value,
             "Prenda": document.getElementById("strEstilo").value,
             "cantidad":document.getElementById("intCantidad").value

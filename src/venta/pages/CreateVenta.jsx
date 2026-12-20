@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export const CreateVenta = () => {
     const onSubmit = () => {
-        axios.post("http://localhost:5005/venta", {
+        axios.post("/venta", {
             "precioTotal": document.getElementById("intPrecioTotal").value,
             "cantidad": document.getElementById("intCantidad").value,
             "fecha": document.getElementById("dateFecha").value,

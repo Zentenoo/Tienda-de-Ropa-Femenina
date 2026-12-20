@@ -5,9 +5,24 @@
       "estilo": "Vestido floral",
       "temporada": "Verano",
       "precioUnitario": 180,
-      "modeloPrenda": "Midi",
-      "modeloColor": "Rosa",
-      "modeloTalla": "M",
+      "modeloPrenda": [
+        {
+          "_id": "1",
+          "descripcion": "Midi"
+        }
+      ],
+      "modeloColor": [
+        {
+          "_id": "1",
+          "descripcion": "Rosa"
+        }
+      ],
+      "modeloTalla": [
+        {
+          "_id": "2",
+          "descripcion": "M"
+        }
+      ],
       "estado": "Activo"
     },
     {
@@ -15,9 +30,24 @@
       "estilo": "Blusa de lino",
       "temporada": "Primavera",
       "precioUnitario": 120,
-      "modeloPrenda": "Manga corta",
-      "modeloColor": "Blanco",
-      "modeloTalla": "S",
+      "modeloPrenda": [
+        {
+          "_id": "2",
+          "descripcion": "Manga corta"
+        }
+      ],
+      "modeloColor": [
+        {
+          "_id": "2",
+          "descripcion": "Blanco"
+        }
+      ],
+      "modeloTalla": [
+        {
+          "_id": "1",
+          "descripcion": "S"
+        }
+      ],
       "estado": "Activo"
     },
     {
@@ -25,9 +55,24 @@
       "estilo": "Chaqueta de jean",
       "temporada": "Invierno",
       "precioUnitario": 250,
-      "modeloPrenda": "Oversize",
-      "modeloColor": "Azul",
-      "modeloTalla": "L",
+      "modeloPrenda": [
+        {
+          "_id": "3",
+          "descripcion": "Oversize"
+        }
+      ],
+      "modeloColor": [
+        {
+          "_id": "3",
+          "descripcion": "Azul"
+        }
+      ],
+      "modeloTalla": [
+        {
+          "_id": "3",
+          "descripcion": "L"
+        }
+      ],
       "estado": "Activo"
     }
   ],
@@ -116,7 +161,13 @@
       "Ap_materno": "Vaca",
       "ci": "1234567",
       "telefono": "70000020",
-      "empleadoTipo": "Vendedora",
+      "empleadoTipo": [
+        {
+          "_id": "1",
+          "descripcion": "Vendedora",
+          "salario": 3000
+        }
+      ],
       "estado": "Activo"
     },
     {
@@ -126,41 +177,116 @@
       "Ap_materno": "Soliz",
       "ci": "7654321",
       "telefono": "70000021",
-      "empleadoTipo": "Encargada de sucursal",
+      "empleadoTipo": [
+        {
+          "_id": "2",
+          "descripcion": "Encargada de sucursal",
+          "salario": 4500
+        }
+      ],
       "estado": "Activo"
     }
   ],
   "empleadoSucursal": [
     {
       "_id": "1",
-      "empleadoSucursal": "Lucía Rojas",
-      "sucursalEmpleado": "Sucursal Centro"
+      "empleadoSucursal": [
+        {
+          "_id": "1",
+          "nombre": "Lucía Rojas"
+        }
+      ],
+      "sucursalEmpleado": [
+        {
+          "_id": "1",
+          "nombre": "Sucursal Centro",
+          "direccion": "Calle Sucre 123",
+          "telefono": "70000010",
+          "estado": "Activo"
+        }
+      ]
     },
     {
       "_id": "2",
-      "empleadoSucursal": "Carla Méndez",
-      "sucursalEmpleado": "Sucursal Equipetrol"
+      "empleadoSucursal": [
+        {
+          "_id": "2",
+          "nombre": "Carla Méndez"
+        }
+      ],
+      "sucursalEmpleado": [
+        {
+          "_id": "2",
+          "nombre": "Sucursal Equipetrol",
+          "direccion": "Av. San Martín 456",
+          "telefono": "70000011",
+          "estado": "Activo"
+        }
+      ]
     }
   ],
   "inventarioPrenda": [
     {
       "_id": "1",
-      "inventarioPrenda": "Vestido floral",
-      "inventarioSucursal": "Sucursal Centro",
+      "inventarioPrenda": [
+        {
+          "_id": "1",
+          "estilo": "Vestido floral",
+          "temporada": "Verano",
+          "precioUnitario": 180
+        }
+      ],
+      "inventarioSucursal": [
+        {
+          "_id": "1",
+          "nombre": "Sucursal Centro",
+          "direccion": "Calle Sucre 123",
+          "telefono": "70000010",
+          "estado": "Activo"
+        }
+      ],
       "cantidad": 12
     },
     {
       "_id": "2",
-      "inventarioPrenda": "Blusa de lino",
-      "inventarioSucursal": "Sucursal Equipetrol",
+      "inventarioPrenda": [
+        {
+          "_id": "2",
+          "estilo": "Blusa de lino",
+          "temporada": "Primavera",
+          "precioUnitario": 120
+        }
+      ],
+      "inventarioSucursal": [
+        {
+          "_id": "2",
+          "nombre": "Sucursal Equipetrol",
+          "direccion": "Av. San Martín 456",
+          "telefono": "70000011",
+          "estado": "Activo"
+        }
+      ],
       "cantidad": 8
     }
   ],
   "inventarioAlmacen": [
     {
       "_id": "1",
-      "prendaAlmacen": "Chaqueta de jean",
-      "almacenPrenda": "Almacén principal",
+      "prendaAlmacen": [
+        {
+          "_id": "3",
+          "estilo": "Chaqueta de jean",
+          "temporada": "Invierno",
+          "precioUnitario": 250
+        }
+      ],
+      "almacenPrenda": [
+        {
+          "_id": "1",
+          "nombre": "Almacén principal",
+          "direccion": "Parque Industrial, lote 8"
+        }
+      ],
       "cantidad": 40
     }
   ],
@@ -177,8 +303,24 @@
   "detalleCompra": [
     {
       "_id": "1",
-      "detalleMerc": "Pedido de temporada",
-      "detallePrenda": "Chaqueta de jean"
+      "detalleMerc": [
+        {
+          "_id": "1",
+          "fechaCompra": "2026-11-02",
+          "cantidad": 60,
+          "precioTotal": 7200,
+          "observaciones": "Pedido de temporada",
+          "estado": "Activo"
+        }
+      ],
+      "detallePrenda": [
+        {
+          "_id": "3",
+          "estilo": "Chaqueta de jean",
+          "temporada": "Invierno",
+          "precioUnitario": 250
+        }
+      ]
     }
   ],
   "venta": [
@@ -193,13 +335,43 @@
   "detalleVenta": [
     {
       "_id": "1",
-      "ventaDetalle": "Venta 2026-12-10",
-      "detallePrenda": "Blusa de lino"
+      "ventaDetalle": [
+        {
+          "_id": "1",
+          "fecha": "2026-12-10",
+          "cantidad": 2,
+          "precioTotal": 300,
+          "estado": "Activo"
+        }
+      ],
+      "detallePrenda": [
+        {
+          "_id": "2",
+          "estilo": "Blusa de lino",
+          "temporada": "Primavera",
+          "precioUnitario": 120
+        }
+      ]
     },
     {
       "_id": "2",
-      "ventaDetalle": "Venta 2026-12-10",
-      "detallePrenda": "Vestido floral"
+      "ventaDetalle": [
+        {
+          "_id": "1",
+          "fecha": "2026-12-10",
+          "cantidad": 2,
+          "precioTotal": 300,
+          "estado": "Activo"
+        }
+      ],
+      "detallePrenda": [
+        {
+          "_id": "1",
+          "estilo": "Vestido floral",
+          "temporada": "Verano",
+          "precioUnitario": 180
+        }
+      ]
     }
   ]
 }

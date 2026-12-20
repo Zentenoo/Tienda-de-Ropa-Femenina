@@ -26,7 +26,7 @@ export const EditarInventarioAlmacen = () => {
     );
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/inventarioAlmacen/${params.id}`, {
+        axios.patch(`/inventarioAlmacen/${params.id}`, {
             "Almacen": document.getElementById("strAlmacen").value,
             "Prenda": document.getElementById("strPrenda").value,
             "cantidad": document.getElementById("intCantidad").value

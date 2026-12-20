@@ -2,7 +2,7 @@ import axios from 'axios'
 
 export const getSucursales = async() => {
 
-    var url = "http://localhost:5005/sucursal"
+    var url = "/sucursal"
 
     const resp = await axios.get(url);
 

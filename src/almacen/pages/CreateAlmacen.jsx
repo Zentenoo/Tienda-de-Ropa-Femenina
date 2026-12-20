@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export const CreateAlmacen = () => {
     const onSubmit = () => {
-        axios.post("http://localhost:5005/almacen", {
+        axios.post("/almacen", {
             "nombre": document.getElementById("strNombre").value,
             "direccion":document.getElementById("strDireccion").value,
         })

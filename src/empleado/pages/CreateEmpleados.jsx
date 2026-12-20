@@ -17,7 +17,7 @@ export const CreateEmpleado = () => {
     );
 
     const onSubmit = () => {
-        axios.post("http://localhost:5005/empleado", {
+        axios.post("/empleado", {
             "nombre": document.getElementById("strNombre").value,
             "Ap_paterno": document.getElementById("strPaterno").value,
             "Ap_materno": document.getElementById("strMaterno").value,

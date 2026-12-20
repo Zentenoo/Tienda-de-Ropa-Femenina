@@ -2,7 +2,7 @@ import axios from 'axios'
 
 export const getColors = async() => {
 
-    var url = "http://localhost:5005/color"
+    var url = "/color"
 
     const resp = await axios.get(url);
 

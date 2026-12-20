@@ -30,7 +30,7 @@ export const CreatePrenda = () => {
     );
 
     const onSubmit = () => {
-        axios.post("http://localhost:5005/prenda", {
+        axios.post("/prenda", {
             "estilo": document.getElementById("strNombre").value,
             "temporada": document.getElementById("strTemporada").value,
             "precioUnitario": document.getElementById("intPrecioUnitario").value,

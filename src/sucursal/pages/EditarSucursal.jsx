@@ -5,7 +5,7 @@ export const EditarSucursal = () => {
 
     const params = useParams()
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/sucursal/${params.id}`, {
+        axios.patch(`/sucursal/${params.id}`, {
             "nombre": document.getElementById("strNombre").value,
             "direccion": document.getElementById("strDireccion").value,
             "telefono": document.getElementById("intTelefono").value,

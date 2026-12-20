@@ -2,7 +2,7 @@ import axios from 'axios'
 
 export const getInventarioPrenda = async() => {
 
-    var url = "http://localhost:5005/inventarioPrenda"
+    var url = "/inventarioPrenda"
 
     const resp = await axios.get(url);
 

@@ -5,7 +5,7 @@ export const EditarAlmacen = () => {
     const params=useParams()
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/almacen/${params.id}`, {
+        axios.patch(`/almacen/${params.id}`, {
             "nombre": document.getElementById("strNombre").value,
             "direccion":document.getElementById("strDireccion").value,
         })

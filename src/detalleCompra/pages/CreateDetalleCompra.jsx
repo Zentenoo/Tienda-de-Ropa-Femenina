@@ -23,7 +23,7 @@ export const CreateDetalleCompra = () => {
     )
 
     const onSubmit = ()=>{
-        axios.post("http://localhost:5005/detalleCompra",{
+        axios.post("/detalleCompra",{
             "Mercaderia":document.getElementById("intCantidad").value,
             "Prenda": document.getElementById("intPrecioUnitario").value
         })

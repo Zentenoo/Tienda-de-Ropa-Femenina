@@ -23,7 +23,7 @@ export const CreateEmpleadoSucursal = () => {
     );
 
     const onSubmit = () => {
-        axios.post("http://localhost:5005/empleadoSucursal", {
+        axios.post("/empleadoSucursal", {
             "Empleado": document.getElementById("strEmpleado").value,
             "Sucursal": document.getElementById("strSucursal").value
         })

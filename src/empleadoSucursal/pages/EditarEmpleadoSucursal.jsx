@@ -26,7 +26,7 @@ export const EditarEmpleadoSucursal = () => {
     );
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/empleadoSucursal/${params.id}`, {
+        axios.patch(`/empleadoSucursal/${params.id}`, {
             "Empleado": document.getElementById("strEmpleado").value,
             "Sucursal": document.getElementById("strSucursal").value
         })

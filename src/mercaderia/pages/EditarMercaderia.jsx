@@ -5,7 +5,7 @@ export const EditarMercaderia = () => {
     const params=useParams()
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/mercaderia/${params.id}`, {
+        axios.patch(`/mercaderia/${params.id}`, {
             "precioTotal": document.getElementById("intPrecioTotal").value,
             "cantidad":document.getElementById("intCantidad").value,
             "observaciones": document.getElementById("strObservaciones").value,

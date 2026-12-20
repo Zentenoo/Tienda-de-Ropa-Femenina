@@ -2,7 +2,7 @@ import axios from 'axios'
 
 export const getTipoEmpleado = async() => {
 
-    var url = "http://localhost:5005/tipoEmpleado"
+    var url = "/tipoEmpleado"
 
     const resp = await axios.get(url);
 

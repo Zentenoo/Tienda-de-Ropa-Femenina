@@ -51,9 +51,11 @@ npm start
 `npm start` levanta dos cosas a la vez:
 
 - La API de prueba en http://localhost:5005, a partir de `mock/db.json`.
-- La aplicación en http://localhost:5173.
+- La aplicación en http://localhost:5175 (puerto elegido para no chocar con otros proyectos de Vite, que usan el 5173).
 
 Para levantarlas por separado: `npm run api` y `npm run dev`.
+
+Para apuntar a otra API, crea un `.env` a partir de `.env.example` y cambia `VITE_API_URL`.
 
 La API trabaja sobre una copia (`mock/db.local.json`), así que los cambios que hagas en la aplicación no modifican los datos de ejemplo. Cada vez que reinicias, vuelves al estado inicial.
 
@@ -61,6 +63,7 @@ La API trabaja sobre una copia (`mock/db.local.json`), así que los cambios que 
 
 ```
 src/
+├── config/api.js          # URL de la API (variable VITE_API_URL)
 ├── router/AppRouter.jsx   # Navegación principal
 ├── prenda/                # Cada módulo tiene:
 │   ├── components/        #   listas y tablas
@@ -68,7 +71,7 @@ src/
 │   ├── pages/             #   crear / editar / listar
 │   └── routes/            #   rutas del módulo
 ├── sucursal/  almacen/  empleado/  venta/  mercaderia/ ...
-mock/db.json               # Datos de ejemplo de la API
+mock/db.json               # Datos de ejemplo de la API (con las relaciones ya resueltas, como las devolvía el backend original)
 ```
 
 ## Notas

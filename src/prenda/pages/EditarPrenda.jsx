@@ -34,7 +34,7 @@ export const EditarPrenda = () => {
     );
 
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/prenda/${params.id}`, {
+        axios.patch(`/prenda/${params.id}`, {
             "estilo": document.getElementById("strNombre").value,
             "temporada": document.getElementById("strTemporada").value,
             "precioUnitario": document.getElementById("intPrecioUnitario").value,

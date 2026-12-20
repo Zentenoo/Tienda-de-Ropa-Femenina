@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 export const EditVenta = () => {
     const params=useParams()
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/venta/${params.id}`, {
+        axios.patch(`/venta/${params.id}`, {
             "precioTotal": document.getElementById("intPrecioTotal").value,
             "cantidad": document.getElementById("intCantidad").value,
             "fecha": document.getElementById("dateFecha").value,

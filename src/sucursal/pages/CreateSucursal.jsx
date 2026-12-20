@@ -2,7 +2,7 @@ import axios from 'axios'
 import { Link } from 'react-router-dom'
 export const CreateSucursal = () => {
     const onSubmit = () => {
-        axios.post("http://localhost:5005/sucursal", {
+        axios.post("/sucursal", {
             "nombre": document.getElementById("strNombre").value,
             "direccion": document.getElementById("strDireccion").value,
             "telefono": document.getElementById("intTelefono").value,

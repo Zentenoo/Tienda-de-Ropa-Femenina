@@ -29,7 +29,7 @@ export const EditarEmpleado = () => {
         }, []
     );
     const onSubmit = () => {
-        axios.patch(`http://localhost:5005/empleado/${params.id}`, {
+        axios.patch(`/empleado/${params.id}`, {
             "nombre": document.getElementById("strNombre").value,
             "Ap_paterno": document.getElementById("strPaterno").value,
             "Ap_materno": document.getElementById("strMaterno").value,

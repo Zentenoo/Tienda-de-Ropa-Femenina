@@ -2,5 +2,5 @@ import axios from 'axios'
 
 
 export const deteteAlmacen =async (id) => {
-    await axios.delete(`http://localhost:5005/almacen/${id}`)
+    await axios.delete(`/almacen/${id}`)
 };
